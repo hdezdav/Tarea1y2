@@ -258,6 +258,8 @@ Z -> aZ | e
 1. **Primary Source:** Aho, Alfred V., Sethi, Ravi, and Ullman, Jeffrey D. "Compilers: Principles, Techniques, and Tools" (Dragon Book) - Algorithm 4.19
 2. Hopcroft, John E., Motwani, Rajeev, and Ullman, Jeffrey D. "Introduction to Automata Theory, Languages, and Computation"
 3. Additional reference: Lecture notes on Context-Free Grammars and Parsing
+4. Kozen, Dexter C. Automata and Computability. New York, NY: Springer New York, 1997.
+5. perplexity (para entender la recursion)
 
 ---
 
